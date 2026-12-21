@@ -6,5 +6,9 @@
 -- it will cover origin copied content, follwing
 -- setting will replace d with _d, which destroy
 -- content register
+
 vim.keymap.set({ "n", "v" }, "d", '"_d')
+vim.keymap.set("x", "p", "P", { desc = "Paste without yanking replaced text" })
+vim.keymap.set("x", "P", "p", { desc = "Paste and yank replaced text" })
+
 require("mini.move").setup({})
